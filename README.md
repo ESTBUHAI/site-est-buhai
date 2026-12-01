@@ -1,6 +1,6 @@
 # Site vitrine [NOM DE L'ENTREPRISE]
 
-Site statique (HTML, CSS, JavaScript sans framework) pour une entreprise générale tous corps d'état : rénovation intégrale, construction de maisons individuelles et extensions. Aucune installation ni étape de compilation : chaque fichier `.html` est une page du site.
+Site statique (HTML, CSS, JavaScript sans framework) pour une entreprise de rénovation énergétique et d'isolation par l'intérieur. Aucune installation ni étape de compilation : chaque fichier `.html` est une page du site.
 
 ## Sommaire
 
@@ -81,7 +81,7 @@ Ouvrez la page dans un éditeur de texte (VS Code, ou directement sur GitHub ave
 
 Décrivez toujours la photo dans `alt` : c'est utile pour Google et pour les personnes malvoyantes.
 
-**Page Réalisations :** chaque chantier est un bloc `<article class="card project">`. Pour en ajouter un, copiez un bloc entier et modifiez-le. L'attribut `data-category` indique le filtre : `renovation`, `construction` ou `extension` (plusieurs possibles, séparés par un espace). Pour une rénovation, le badge DPE se règle avec la classe `dpe__badge--f` (lettres `a` à `g`). Une fois vos vrais chantiers en place, **supprimez** les fiches exemples, les mentions « Fiche exemple » et l'encadré jaune « Fiches exemples » en haut de la page.
+**Page Réalisations :** chaque chantier est un bloc `<article class="card project">`. Pour en ajouter un, copiez un bloc entier et modifiez-le. L'attribut `data-category` indique le filtre : `isolation`, `renovation`, ou `isolation renovation` pour les deux. Le badge DPE se règle avec la classe `dpe__badge--f` (lettres `a` à `g`). Une fois vos vrais chantiers en place, **supprimez** les fiches exemples, les mentions « Fiche exemple » et l'encadré jaune « Fiches exemples » en haut de la page.
 
 Ne publiez que des chiffres réels (surface, durée, classes DPE avant/après issues des diagnostics).
 

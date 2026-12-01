@@ -1,0 +1,8 @@
+{
+  "name": "[NOM DE L'ENTREPRISE]",
+  "short_name": "[NOM DE L'ENTREPRISE]",
+  "icons": [{ "src": "/assets/img/favicon.svg", "sizes": "any", "type": "image/svg+xml" }],
+  "theme_color": "#1e2a3a",
+  "background_color": "#f6f5f2",
+  "display": "browser"
+}

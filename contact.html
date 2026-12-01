@@ -4,16 +4,16 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- SEO : titre et description propres à cette page -->
-  <title>Devis rénovation énergétique & isolation à [VILLE] | [NOM DE L'ENTREPRISE]</title>
-  <meta name="description" content="Demandez votre devis gratuit de rénovation énergétique ou d'isolation d'appartement à [VILLE]. Réponse rapide, visite technique sans engagement.">
+  <title>Devis rénovation, construction & extension à [VILLE] | [NOM DE L'ENTREPRISE]</title>
+  <meta name="description" content="Demandez votre devis gratuit de rénovation, construction de maison ou extension à [VILLE]. Réponse rapide, visite sans engagement.">
   <link rel="canonical" href="https://site-est-buhai.vercel.app/contact.html">
   <meta name="theme-color" content="#1e2a3a">
   <!-- Partage sur les réseaux sociaux -->
   <meta property="og:type" content="website">
   <meta property="og:locale" content="fr_FR">
   <meta property="og:site_name" content="[NOM DE L'ENTREPRISE]">
-  <meta property="og:title" content="Devis rénovation énergétique & isolation à [VILLE] | [NOM DE L'ENTREPRISE]">
-  <meta property="og:description" content="Demandez votre devis gratuit de rénovation énergétique ou d'isolation d'appartement à [VILLE]. Réponse rapide, visite technique sans engagement.">
+  <meta property="og:title" content="Devis rénovation, construction & extension à [VILLE] | [NOM DE L'ENTREPRISE]">
+  <meta property="og:description" content="Demandez votre devis gratuit de rénovation, construction de maison ou extension à [VILLE]. Réponse rapide, visite sans engagement.">
   <meta property="og:url" content="https://site-est-buhai.vercel.app/contact.html">
   <meta property="og:image" content="https://site-est-buhai.vercel.app/assets/img/og-image.jpg">
   <!-- Polices auto-hébergées, préchargées pour un affichage rapide -->
@@ -31,7 +31,7 @@
     <div class="container site-header__inner">
       <a class="logo" href="index.html" aria-label="[NOM DE L'ENTREPRISE], retour à l'accueil">
         <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#1e2a3a"/><path d="M14 31 32 16l18 15" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M19 28v20h26V28" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round"/><path d="M38 34c-8 0-12 4-12 10 6 0 12-3 12-10z" fill="#7fb398"/></svg>
-        <span>[NOM DE L'ENTREPRISE]<small>Rénovation énergétique &amp; isolation</small></span>
+        <span>[NOM DE L'ENTREPRISE]<small>Entreprise tous corps d'état</small></span>
       </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu-principal">
         <span class="visually-hidden">Ouvrir le menu</span>
@@ -61,7 +61,7 @@
             <li><span aria-current="page">Contact & devis</span></li>
           </ol>
         </nav>
-        <h1>Devis rénovation et isolation à [VILLE]</h1>
+        <h1>Devis rénovation, construction et extension à [VILLE]</h1>
         <p>Décrivez votre projet en deux minutes : nous vous recontactons pour organiser une visite technique gratuite et sans engagement.</p>
       </div>
     </section>
@@ -82,6 +82,17 @@
               <div class="field"><label for="email">Email <span class="req">*</span></label><input id="email" name="email" type="email" autocomplete="email" required></div>
               <div class="field"><label for="ville">Ville du bien <span class="req">*</span></label><input id="ville" name="ville" type="text" autocomplete="address-level2" required></div>
             </div>
+            <div class="field">
+              <label for="type-projet">Type de projet <span class="req">*</span></label>
+              <select id="type-projet" name="type_de_projet" required>
+                <option value="">Choisir…</option>
+                <option>Rénovation intégrale</option>
+                <option>Construction de maison</option>
+                <option>Extension</option>
+                <option>Isolation / rénovation énergétique</option>
+                <option>Autre</option>
+              </select>
+            </div>
             <div class="form-row">
               <div class="field">
                 <label for="type-bien">Type de bien <span class="req">*</span></label>
@@ -90,6 +101,7 @@
                   <option>Appartement (investissement locatif)</option>
                   <option>Appartement (résidence principale)</option>
                   <option>Maison</option>
+                  <option>Terrain à bâtir</option>
                   <option>Local / autre</option>
                 </select>
               </div>
@@ -97,8 +109,8 @@
             </div>
             <div class="field">
               <label for="projet">Description du projet <span class="req">*</span></label>
-              <textarea id="projet" name="description_projet" required placeholder="Ex. : T2 classé F à isoler avant mise en location, travaux souhaités, délai…"></textarea>
-              <span class="field-hint">Indiquez si possible la classe DPE actuelle et votre délai.</span>
+              <textarea id="projet" name="description_projet" required placeholder="Ex. : rénovation complète d'une maison, extension de 25 m², construction sur terrain de 600 m²… et votre délai."></textarea>
+              <span class="field-hint">Pour une rénovation, indiquez si possible la classe DPE actuelle.</span>
             </div>
             <label class="form-consent"><input type="checkbox" name="consentement_rgpd" value="oui" required><span>J'accepte que mes données soient utilisées pour être recontacté au sujet de ma demande. <a href="politique-confidentialite.html">En savoir plus</a></span></label>
             <p class="form-status" role="status" hidden></p>
@@ -147,9 +159,9 @@
         <div>
           <a class="logo" href="index.html">
             <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#1e2a3a"/><path d="M14 31 32 16l18 15" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M19 28v20h26V28" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round"/><path d="M38 34c-8 0-12 4-12 10 6 0 12-3 12-10z" fill="#7fb398"/></svg>
-            <span>[NOM DE L'ENTREPRISE]<small>Rénovation énergétique &amp; isolation</small></span>
+            <span>[NOM DE L'ENTREPRISE]<small>Entreprise tous corps d'état</small></span>
           </a>
-          <p class="mt-md">Rénovation énergétique d'appartements et isolation thermique par l'intérieur pour investisseurs et particuliers, à [VILLE / DÉPARTEMENTS].</p>
+          <p class="mt-md">Entreprise tous corps d'état : rénovation intégrale d'appartements et de maisons, construction de maisons individuelles et extensions, à [VILLE / DÉPARTEMENTS].</p>
           <ul class="footer-guarantees">
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg><span>Assurance décennale</span></li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 6-6"/><path d="M15 8h5v5"/></svg><span>Suivi DPE avec diagnostiqueurs certifiés</span></li>
@@ -167,9 +179,10 @@
         <div>
           <p class="footer-title">Prestations</p>
           <ul class="footer-list">
-            <li><a href="prestations.html#isolation">Isolation par l'intérieur</a></li>
-            <li><a href="prestations.html#renovation">Rénovation globale</a></li>
-            <li><a href="prestations.html#accompagnement">Gestion de chantier</a></li>
+            <li><a href="prestations.html#renovation">Rénovation intégrale</a></li>
+            <li><a href="prestations.html#construction">Construction de maison</a></li>
+            <li><a href="prestations.html#extension">Extension</a></li>
+            <li><a href="prestations.html#isolation">Isolation &amp; énergie</a></li>
           </ul>
         </div>
         <div>

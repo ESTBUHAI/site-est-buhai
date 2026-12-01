@@ -1,0 +1,6 @@
+# Autorise l'indexation de tout le site
+User-agent: *
+Allow: /
+Disallow: /merci.html
+
+Sitemap: https://site-est-buhai.vercel.app/sitemap.xml

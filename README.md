@@ -166,6 +166,8 @@ Toutes les couleurs sont définies une seule fois en haut de `assets/css/style.c
 | `--color-text` | `#2b2f36` anthracite | Texte courant |
 | `--color-bg` | `#f6f5f2` blanc cassé | Fond général |
 
-Modifiez la valeur et toutes les pages suivent. Polices : Manrope (titres) et Inter (texte), sous licence libre SIL Open Font License (fichiers de licence dans `assets/fonts/`).
+Modifiez la valeur et toutes les pages suivent. **Important :** les navigateurs gardent `style.css` en mémoire pendant 30 jours. Après chaque modification de `style.css` ou `main.js`, augmentez le numéro `?v=2` (en `?v=3`, etc.) dans la balise correspondante en haut de chaque page HTML, sinon vos visiteurs verront l'ancienne version.
+
+Polices : Manrope (titres) et Inter (texte), sous licence libre SIL Open Font License (fichiers de licence dans `assets/fonts/`).
 
 **Carte de la page Contact :** dans `contact.html`, l'attribut `data-map-src` contient `bbox=ouest,sud,est,nord`. Pour centrer la carte sur votre zone, ouvrez https://www.openstreetmap.org, cadrez votre zone, cliquez sur **Partager → HTML**, et copiez l'adresse `src` proposée dans `data-map-src`.

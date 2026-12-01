@@ -26,7 +26,6 @@ index.html                      Accueil
 prestations.html                Prestations
 realisations.html               Réalisations (galerie filtrable)
 a-propos.html                   À propos
-aides-financement.html          Aides et financement
 contact.html                    Contact et formulaire de devis
 merci.html                      Confirmation après envoi du formulaire
 mentions-legales.html           Mentions légales
@@ -109,9 +108,7 @@ Si vous changez d'hébergeur, mettez à jour le bloc « Hébergeur » des mentio
 
 ## 8. La qualification RGE
 
-L'entreprise n'est pas qualifiée RGE à ce jour, et le site ne revendique **aucune** qualification. La page `aides-financement.html` explique honnêtement que MaPrimeRénov', l'Éco-PTZ et les primes CEE exigent une entreprise RGE.
-
-Le jour où un dossier est déposé auprès de Qualibat, vous pourrez ajouter « Qualification RGE Qualibat : démarches en cours ». Une fois la qualification obtenue, mettez à jour l'encadré « Bon à savoir : la qualification RGE » de `aides-financement.html`, et n'ajoutez le logo officiel qu'en respectant les règles d'usage de Qualibat.
+L'entreprise n'est pas qualifiée RGE à ce jour, et le site ne revendique **aucune** qualification. Le jour où un dossier est déposé auprès de Qualibat, vous pourrez ajouter « Qualification RGE Qualibat : démarches en cours » ; n'ajoutez le logo officiel qu'une fois la qualification délivrée, en respectant les règles d'usage de Qualibat.
 
 ## 9. Publier une modification (GitHub + Vercel)
 

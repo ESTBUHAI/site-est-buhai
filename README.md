@@ -1,6 +1,6 @@
 # Site vitrine [NOM DE L'ENTREPRISE]
 
-Site statique (HTML, CSS, JavaScript sans framework) pour une entreprise de rénovation énergétique et d'isolation par l'intérieur. Aucune installation ni étape de compilation : chaque fichier `.html` est une page du site.
+Site statique (HTML, CSS, JavaScript sans framework) pour une entreprise de rénovation complète et d'isolation d'appartements. Aucune installation ni étape de compilation : chaque fichier `.html` est une page du site.
 
 ## Sommaire
 

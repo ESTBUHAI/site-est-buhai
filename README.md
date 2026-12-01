@@ -11,7 +11,7 @@ Site statique (HTML, CSS, JavaScript sans framework) pour une entreprise de rén
 5. [Ajouter vos avis clients](#5-ajouter-vos-avis-clients)
 6. [Activer le formulaire de devis (Formspree)](#6-activer-le-formulaire-de-devis-formspree)
 7. [Compléter les pages légales](#7-compléter-les-pages-légales)
-8. [Mettre à jour la mention RGE](#8-mettre-à-jour-la-mention-rge)
+8. [La qualification RGE](#8-la-qualification-rge)
 9. [Publier une modification (GitHub + Vercel)](#9-publier-une-modification-github--vercel)
 10. [Brancher un nom de domaine](#10-brancher-un-nom-de-domaine)
 11. [Cookies et statistiques](#11-cookies-et-statistiques)
@@ -107,9 +107,11 @@ Dans `mentions-legales.html` et `politique-confidentialite.html`, toutes les inf
 
 Si vous changez d'hébergeur, mettez à jour le bloc « Hébergeur » des mentions légales et la section « Hébergement » de la politique de confidentialité.
 
-## 8. Mettre à jour la mention RGE
+## 8. La qualification RGE
 
-Le site indique partout « Qualification RGE Qualibat : démarches en cours ». Le jour où la qualification est obtenue, cherchez `RGE` dans tous les fichiers et mettez à jour les textes (notamment l'encadré « Important : la qualification RGE » de `aides-financement.html`). N'ajoutez le logo officiel Qualibat RGE qu'une fois la qualification délivrée, en respectant les règles d'usage de Qualibat.
+L'entreprise n'est pas qualifiée RGE à ce jour, et le site ne revendique **aucune** qualification. La page `aides-financement.html` explique honnêtement que MaPrimeRénov', l'Éco-PTZ et les primes CEE exigent une entreprise RGE.
+
+Le jour où un dossier est déposé auprès de Qualibat, vous pourrez ajouter « Qualification RGE Qualibat : démarches en cours ». Une fois la qualification obtenue, mettez à jour l'encadré « Bon à savoir : la qualification RGE » de `aides-financement.html`, et n'ajoutez le logo officiel qu'en respectant les règles d'usage de Qualibat.
 
 ## 9. Publier une modification (GitHub + Vercel)
 

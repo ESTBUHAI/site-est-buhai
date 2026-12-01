@@ -2,7 +2,7 @@
   "name": "EST BUHAI",
   "short_name": "EST BUHAI",
   "icons": [{ "src": "/assets/img/favicon.svg", "sizes": "any", "type": "image/svg+xml" }],
-  "theme_color": "#1e2a3a",
+  "theme_color": "#13285c",
   "background_color": "#f6f5f2",
   "display": "browser"
 }

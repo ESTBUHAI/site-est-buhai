@@ -33,15 +33,18 @@
 /* 2. Variables -------------------------------------------------------------
    Pour changer l'identité visuelle, modifiez uniquement ce bloc. */
 :root {
-  /* Marque : bleu ardoise sobre */
-  --color-primary: #1e2a3a;
-  --color-primary-dark: #141d29;
-  --color-primary-light: #eceff3;
+  /* Marque : bleu profond du logo */
+  --color-primary: #13285c;
+  --color-primary-dark: #0c1a3d;
+  --color-primary-light: #e9edf6;
 
-  /* Action : vert sauge foncé, discret mais contrasté (texte blanc AA) */
-  --color-accent: #3d6b55;
-  --color-accent-dark: #2f5543;
-  --color-accent-light: #e8efea;
+  /* Action : rouge du logo (texte blanc AA) */
+  --color-accent: #b81d2c;
+  --color-accent-dark: #941723;
+  --color-accent-light: #fbeaec;
+
+  /* Rehaut : jaune du logo, réservé aux fonds foncés et aux filets */
+  --color-highlight: #f5c518;
 
   /* Neutres */
   --color-text: #2b2f36;
@@ -119,8 +122,8 @@ h1 { font-size: var(--fs-h1); font-weight: 800; }
 h2 { font-size: var(--fs-h2); font-weight: 800; }
 h3 { font-size: var(--fs-h3); font-weight: 700; }
 p { margin: 0 0 var(--space-sm); }
-a { color: var(--color-accent-dark); text-underline-offset: 3px; }
-a:hover { color: var(--color-primary); }
+a { color: var(--color-primary); text-underline-offset: 3px; }
+a:hover { color: var(--color-accent); }
 img,
 svg,
 picture { display: block; max-width: 100%; height: auto; }
@@ -152,7 +155,8 @@ button, input, select, textarea { font: inherit; color: inherit; }
   color: var(--color-accent);
   margin-bottom: var(--space-xs);
 }
-.section--dark .eyebrow { color: #a9c9b7; }
+.section--dark .eyebrow,
+.hero .eyebrow { color: var(--color-highlight); }
 .lead { font-size: 1.125rem; color: var(--color-text-muted); }
 .section--dark .lead { color: #c3cbd5; }
 
@@ -200,7 +204,9 @@ button, input, select, textarea { font: inherit; color: inherit; }
   z-index: 50;
   /* Fond opaque : un backdrop-filter casserait le menu mobile en position fixe */
   background: #fff;
-  border-bottom: 1px solid var(--color-border);
+  border-bottom: 4px solid;
+  /* Filet tricolore bleu, jaune, rouge repris du logo */
+  border-image: linear-gradient(90deg, #13285c 0 33.33%, #f5c518 33.33% 66.66%, #b81d2c 66.66% 100%) 1;
 }
 .site-header__inner {
   display: flex;
@@ -314,7 +320,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 }
 .footer-guarantees { list-style: none; padding: 0; margin: var(--space-sm) 0 0; }
 .footer-guarantees li { display: flex; gap: 0.5rem; align-items: flex-start; margin-bottom: 0.4rem; }
-.footer-guarantees svg { width: 18px; height: 18px; flex-shrink: 0; margin-top: 3px; color: #a9c9b7; }
+.footer-guarantees svg { width: 18px; height: 18px; flex-shrink: 0; margin-top: 3px; color: var(--color-highlight); }
 
 /* 6. Cartes ---------------------------------------------------------------- */
 .card {
@@ -362,7 +368,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
   height: 1.1rem;
   border-radius: 50%;
   background: var(--color-accent-light)
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%233d6b55' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E")
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23b81d2c' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E")
     center / 70% no-repeat;
 }
 .section--dark .check-list li::before { background-color: rgba(255, 255, 255, 0.12); }
@@ -371,7 +377,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .trust-bar { display: grid; gap: var(--space-sm); }
 .trust-item { display: flex; gap: 0.9rem; align-items: flex-start; }
 .trust-item svg { width: 32px; height: 32px; flex-shrink: 0; color: var(--color-accent); }
-.section--dark .trust-item svg { color: #a9c9b7; }
+.section--dark .trust-item svg { color: var(--color-highlight); }
 .trust-item strong { display: block; font-family: var(--font-heading); color: var(--color-primary); }
 .section--dark .trust-item strong { color: #fff; }
 .trust-item span { font-size: 0.95rem; color: var(--color-text-muted); }
@@ -677,7 +683,7 @@ tr:last-child td { border-bottom: 0; }
 .hero__grid { display: grid; gap: var(--space-lg); align-items: center; }
 .hero__points { list-style: none; padding: 0; margin: var(--space-md) 0; display: grid; gap: 0.5rem; }
 .hero__points li { display: flex; gap: 0.6rem; align-items: center; }
-.hero__points svg { width: 20px; height: 20px; color: #a9c9b7; flex-shrink: 0; }
+.hero__points svg { width: 20px; height: 20px; color: var(--color-highlight); flex-shrink: 0; }
 .hero__card {
   background: rgba(255, 255, 255, 0.06);
   border: 1px solid rgba(255, 255, 255, 0.12);
@@ -699,12 +705,12 @@ tr:last-child td { border-bottom: 0; }
 .breadcrumb ol { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 0.4rem; }
 .breadcrumb li + li::before { content: "/"; margin-right: 0.4rem; color: #7d8897; }
 .breadcrumb a { color: #dfe4ea; }
-.breadcrumb [aria-current] { color: #a9c9b7; }
+.breadcrumb [aria-current] { color: var(--color-highlight); }
 
 .audience { border-top: 4px solid var(--color-accent); }
 .audience--investor { border-top-color: var(--color-primary); }
 
-.cta-band { background: var(--color-accent-dark); color: #e4efe8; padding-block: var(--space-lg); }
+.cta-band { background: var(--color-primary-dark); border-top: 4px solid var(--color-highlight); color: #dfe4ea; padding-block: var(--space-lg); }
 .cta-band h2 { color: #fff; margin-bottom: var(--space-xs); }
 .cta-band p { margin: 0; }
 .cta-band__inner { display: grid; gap: var(--space-md); align-items: center; }

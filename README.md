@@ -160,8 +160,9 @@ Toutes les couleurs sont définies une seule fois en haut de `assets/css/style.c
 
 | Variable | Couleur | Usage |
 |---|---|---|
-| `--color-primary` | `#1e2a3a` bleu ardoise | Titres, header, sections foncées |
-| `--color-accent` | `#3d6b55` vert sauge foncé | Boutons « Demander un devis » |
+| `--color-primary` | `#13285c` bleu du logo | Titres, liens, sections foncées |
+| `--color-accent` | `#b81d2c` rouge du logo | Boutons « Demander un devis » |
+| `--color-highlight` | `#f5c518` jaune du logo | Petits accents (filets, sur-titres sur fond foncé) |
 | `--color-text` | `#2b2f36` anthracite | Texte courant |
 | `--color-bg` | `#f6f5f2` blanc cassé | Fond général |
 

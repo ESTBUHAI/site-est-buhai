@@ -230,6 +230,12 @@ button, input, select, textarea { font: inherit; color: inherit; }
   letter-spacing: 0.02em;
 }
 .logo:hover { color: var(--color-primary); }
+.logo picture { flex-shrink: 0; }
+.logo__img { height: 48px; width: auto; }
+.logo__tagline { border-left: 1px solid var(--color-border); padding-left: 0.6rem; }
+/* Le logo est sombre : sur le pied de page foncé, on le pose sur un fond clair */
+.site-footer .logo__img { background: #fff; padding: 6px 10px; border-radius: var(--radius); height: 60px; box-sizing: content-box; }
+.site-footer .logo__tagline { border-left-color: rgba(255, 255, 255, 0.2); }
 
 .nav-toggle {
   display: inline-flex;

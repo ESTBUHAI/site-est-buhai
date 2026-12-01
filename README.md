@@ -1,4 +1,4 @@
-# Site vitrine [NOM DE L'ENTREPRISE]
+# Site vitrine EST BUHAI
 
 Site statique (HTML, CSS, JavaScript sans framework) pour une entreprise de rénovation complète et d'isolation d'appartements. Aucune installation ni étape de compilation : chaque fichier `.html` est une page du site.
 
@@ -15,7 +15,8 @@ Site statique (HTML, CSS, JavaScript sans framework) pour une entreprise de rén
 9. [Publier une modification (GitHub + Vercel)](#9-publier-une-modification-github--vercel)
 10. [Brancher un nom de domaine](#10-brancher-un-nom-de-domaine)
 11. [Cookies et statistiques](#11-cookies-et-statistiques)
-12. [Changer les couleurs ou les polices](#12-changer-les-couleurs-ou-les-polices)
+12. [Changer le logo](#12-changer-le-logo)
+13. [Changer les couleurs ou les polices](#13-changer-les-couleurs-ou-les-polices)
 
 ---
 
@@ -37,7 +38,7 @@ vercel.json                     Réglages de cache et de sécurité pour Vercel
 assets/css/style.css            Toute la mise en forme
 assets/js/main.js               Menu mobile, filtres, avant/après, formulaire, carte
 assets/fonts/                   Polices Inter et Manrope (hébergées sur le site)
-assets/img/                     Logo, favicon, image de partage, photos
+assets/img/                     Logo EST BUHAI, favicon, image de partage, photos
 ```
 
 Le **header** (menu) et le **footer** (pied de page) sont recopiés dans chaque page. Ils sont encadrés par les commentaires `<!-- ================= HEADER … -->` et `<!-- ================= FOOTER … -->`. Si vous modifiez l'un d'eux, faites la même modification dans toutes les pages (la fonction « Rechercher et remplacer dans tous les fichiers » de votre éditeur le fait en une fois).
@@ -48,7 +49,6 @@ Les informations encore inconnues sont écrites entre crochets. Utilisez « Rech
 
 | À rechercher | Remplacer par | Exemple |
 |---|---|---|
-| `[NOM DE L'ENTREPRISE]` | Le nom commercial | `EST BUHAI` |
 | `[VILLE / DÉPARTEMENTS]` | La zone d'intervention | `Strasbourg et Bas-Rhin (67)` |
 | `[VILLE]` | La ville principale | `Strasbourg` |
 | `[NUMÉRO-INTERNATIONAL]` | Le téléphone au format international, **sans espaces** (pour les liens « Appeler ») | `+33612345678` |
@@ -150,7 +150,11 @@ Si vous ajoutez un jour un outil de statistiques :
 - **Sans bandeau** : choisissez un outil exempté de consentement selon la CNIL, configuré en mode exempté (par exemple Matomo ou Plausible), et ajoutez-le à la politique de confidentialité.
 - **Avec Google Analytics ou des pixels publicitaires** : un bandeau de consentement conforme devient obligatoire (refuser doit être aussi simple qu'accepter, aucun traceur avant le choix). Utilisez une solution reconnue comme tarteaucitron.js et mettez à jour la politique de confidentialité ainsi que la mention du pied de page.
 
-## 12. Changer les couleurs ou les polices
+## 12. Changer le logo
+
+Le logo est dans `assets/img/` : `logo-est-buhai-original.png` (version détourée en grande taille), et les versions affichées `logo-est-buhai.png`, `logo-est-buhai.webp` et `logo-est-buhai@2x.webp`. Pour le remplacer, gardez les mêmes noms de fichiers avec un fond transparent. Dans le pied de page foncé, il est posé sur un fond blanc arrondi (réglage `.site-footer .logo__img` dans `style.css`).
+
+## 13. Changer les couleurs ou les polices
 
 Toutes les couleurs sont définies une seule fois en haut de `assets/css/style.css`, dans le bloc `:root` :
 
